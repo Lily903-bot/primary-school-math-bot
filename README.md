@@ -36,5 +36,5 @@ print(response.speech)
 ## 开发与测试
 
 ```bash
-PYTHONPATH=src python -m unittest
+PYTHONPATH=src python3 -m unittest discover -s tests
 ```
